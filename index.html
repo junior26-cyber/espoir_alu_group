@@ -12,6 +12,15 @@
     <link rel="icon" type="image/png" href="images/636b7e2a8d567-LOGO-WEB.jpg">
     <style>
         :where([class^="ri-"])::before { content: "\f3c2"; }
+        /* Animation lente de rebond */
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-bounce-slow {
+  animation: bounce-slow 2s infinite;
+}
+
     </style>
     <script>
         tailwind.config = {
@@ -58,7 +67,7 @@
                 <a href="#contact" class="text-gray-700 hover:text-primary transition-colors duration-300 font-medium">Contact</a>
             </div>
             
-            <a href="#" 
+            <a href="galerie.html" 
              class="relative inline-block px-6 py-3 font-semibold text-white rounded-xl 
              bg-gradient-to-r from-blue-600 to-blue-500
              hover:from-blue-500 hover:to-blue-700
@@ -258,7 +267,6 @@
                                 <div>
                                     <div class="font-medium text-gray-800">Adresse</div>
                                     <div class="text-gray-600">5ème von à gauche dans la rue de l’hôtel St Manick
-
                                         Tokoin Nukafu - 21 BP 47</div>
                                 </div>
                             </div>
@@ -268,7 +276,8 @@
                                 </div>
                                 <div>
                                     <div class="font-medium text-gray-800">Téléphone</div>
-                                    <div class="text-gray-600">+228 91 60 19 62</div>
+                                    <div class="text-gray-600">+1(309) 519-7025</div>
+                                    <div class="text-gray-600">+228 96 31 76 14</div>
                                 </div>
                             </div>
                             <div class="flex items-center">
@@ -292,75 +301,91 @@
                         </div>
                     </div>
                     
-                    <div class="bg-green-600 p-8 rounded-2xl shadow-lg text-center">
-    <div class="w-16 h-16 flex items-center justify-center bg-white/20 rounded-full mx-auto mb-4">
+                    <div class="bg-green-600 p-8 rounded-2xl shadow-lg text-center transition-all duration-500 ease-out overflow-hidden animate-bounce-slow">
+    <div class="w-16 h-16 flex items-center justify-center bg-white/20 rounded-full mx-auto mb-4 animate-pulse">
         <i class="ri-whatsapp-line text-3xl text-white"></i>
     </div>
     <h4 class="text-xl font-semibold text-white mb-2">Contact rapide</h4>
     <p class="text-white/90 mb-4">Besoin d'une réponse immédiate ?</p>
 
-    <a href="https://wa.me/22891601962?text=Bonjour%20Espoir%20Alu%20" target="_blank"
+    <a href="https://wa.me/+13095197025?text=Bonjour%20Espoir%20Alu%20" target="_blank"
        class="bg-white text-green-600 px-6 py-3 rounded-xl font-semibold 
               hover:bg-gray-100 transition-all duration-300 whitespace-nowrap inline-block">
         WhatsApp
     </a>
-      </div>
-
+</div>
                 </div>
             </div>
         </div>
     </section>
 
     <footer class="bg-gray-900 text-white py-16">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid md:grid-cols-3 gap-12 mb-8">
-                <div>
-                    <div class="flex items-center mb-6">
-                        <div class="w-10 h-10 flex items-center justify-center mr-3">
-            <img src="images/636b7e2a8d567-LOGO-WEB.jpg" alt="Logo Espoir Alu G"  class="w-full h-full object-cover rounded-full border border-gray-300">
-           </div>
-                        <span class="text-2xl font-bold">Espoir Alu Groupe</span>
-                    </div>
-                    <p class="text-gray-400 leading-relaxed">
-                        Votre partenaire de confiance pour tous vos projets de menuiserie aluminium. 
-                        Excellence, innovation et service client au cœur de notre métier.
-                    </p>
-                </div>
-                
-                <div>
-                    <h4 class="text-lg font-semibold mb-6">Liens rapides</h4>
-                    <div class="space-y-3">
-                        <a href="#accueil" class="block text-gray-400 hover:text-white transition-colors duration-300">Accueil</a>
-                        <a href="#services" class="block text-gray-400 hover:text-white transition-colors duration-300">Nos Services</a>
-                        <a href="#apropos" class="block text-gray-400 hover:text-white transition-colors duration-300">À propos</a>
-                        <a href="#contact" class="block text-gray-400 hover:text-white transition-colors duration-300">Contact</a>
-                         <a href="#" class="block text-gray-400 hover:text-white transition-colors duration-300">Galerie</a>
-                    </div>
-                </div>
-                
-                <div>
-                    <h4 class="text-lg font-semibold mb-6">Suivez-nous</h4>
-                    <div class="flex space-x-4">
-                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary transition-colors duration-300">
-                            <i class="ri-facebook-line text-xl"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary transition-colors duration-300">
-                            <i class="ri-instagram-line text-xl"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary transition-colors duration-300">
-                            <i class="ri-linkedin-line text-xl"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="border-t border-gray-800 pt-8 text-center">
-                <p class="text-gray-400">
-                    © 2025 Espoir Alu Groupe. Tous droits réservés. | Menuiserie aluminium professionnelle
-                </p>
-            </div>
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-12 mb-8">
+      <!-- Logo + description -->
+      <div>
+        <div class="flex items-center mb-6">
+          <div class="w-10 h-10 flex items-center justify-center mr-3">
+            <img src="images/636b7e2a8d567-LOGO-WEB.jpg" alt="Logo Espoir Alu G" class="w-full h-full object-cover rounded-full border border-gray-300">
+          </div>
+          <span class="text-2xl font-bold">Espoir Alu Groupe</span>
         </div>
-    </footer>
+        <p class="text-gray-400 leading-relaxed">
+          Votre partenaire de confiance pour tous vos projets de menuiserie aluminium. 
+          Excellence, innovation et service client au cœur de notre métier.
+        </p>
+      </div>
+
+      <!-- Liens rapides -->
+      <div>
+        <h4 class="text-lg font-semibold mb-6">Liens rapides</h4>
+        <div class="space-y-3">
+          <a href="#accueil" class="block text-gray-400 hover:text-white transition-colors duration-300">Accueil</a>
+          <a href="#services" class="block text-gray-400 hover:text-white transition-colors duration-300">Nos Services</a>
+          <a href="#apropos" class="block text-gray-400 hover:text-white transition-colors duration-300">À propos</a>
+          <a href="#contact" class="block text-gray-400 hover:text-white transition-colors duration-300">Contact</a>
+          <a href="galerie.html" class="block text-gray-400 hover:text-white transition-colors duration-300">Galerie</a>
+        </div>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div>
+        <h4 class="text-lg font-semibold mb-6">Suivez-nous</h4>
+        <div class="flex space-x-4 mb-6">
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary transition-colors duration-300">
+            <i class="ri-facebook-line text-xl"></i>
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary transition-colors duration-300">
+            <i class="ri-tiktok-line text-xl"></i>
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary transition-colors duration-300">
+            <i class="ri-linkedin-line text-xl"></i>
+          </a>
+        </div>
+
+        <div class="rounded-xl overflow-hidden shadow-lg">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.833901803533!2d1.2328001748026336!3d6.152994693834124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023e3028c7c8483%3A0x715f2cf3abdf0d09!2sEts%20Espoir%20Aluminium!5e0!3m2!1sfr!2stg!4v1758842094791!5m2!1sfr!2stg" 
+            width="100%" 
+            height="150" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-gray-800 pt-8 text-center">
+      <p class="text-gray-400">
+        © 2025 Espoir Alu Groupe. Tous droits réservés. | Menuiserie aluminium professionnelle
+      </p>
+    </div>
+  </div>
+</footer>
+
 
     <script id="headerScroll">
         document.addEventListener('DOMContentLoaded', function() {
@@ -447,5 +472,22 @@
         });
     </script>
 
-<script src="https://static.readdy.ai/static/share.js"></script></body>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          primary: '#1E40AF', 
+          secondary: '#10B981'
+        },
+      }
+    },
+    corePlugins: {
+      preflight: true, 
+      
+    }
+  }
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+
 </html>
